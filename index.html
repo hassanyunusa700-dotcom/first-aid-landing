@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fast Aid - First Aid Training in Nigeria</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{margin:0;font-family:Arial;background:#f8fafc;color:#111827;text-align:center}
+.hero{padding:70px 20px;background:linear-gradient(rgba(220,38,38,0.85),rgba(153,27,27,0.85)),url('https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=800');background-size:cover;color:white}
+.hero h1{font-size:38px;margin:0}
+.hero p{font-size:18px}
+.btn{display:inline-block;background:white;color:#dc2626;padding:14px 25px;border-radius:25px;text-decoration:none;font-weight:bold;margin:5px}
+.btn-green{background:#25D366;color:white}
+.btn-red{background:#dc2626;color:white}
+.section{padding:40px 20px;max-width:700px;margin:auto;text-align:left}
+.card{background:white;padding:20px;border-radius:15px;margin:15px 0;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+.card h3{margin:0 0 5px 0;color:#dc2626}
+.price{color:#dc2626;font-size:22px;font-weight:bold}
+input,select{width:100%;padding:14px;margin:8px 0;border-radius:10px;border:1px solid #d1d5db;box-sizing:border-box;font-size:16px}
+.emergency{background:#fef2f2;border:2px solid #dc2626;padding:20px;border-radius:15px;margin:20px 0;text-align:center}
+footer{padding:20px;color:white;background:#111827}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<h1>🩹 Fast Aid Nigeria</h1>
+<p>Learn First Aid. Save A Life.</p>
+<p>Online + Physical Training in Lagos & Benin City</p>
+<a class="btn" href="#courses">See Courses</a>
+<a class="btn btn-green" href="https://wa.me/2349165905386">Register on WhatsApp</a>
+</div>
+
+<div class="section">
+<div class="emergency">
+<h2>🚨 Emergency? What To Do Now</h2>
+<p><b>1. Bleeding:</b> Press clean cloth hard, don't remove it</p>
+<p><b>2. Burns:</b> Run cool water 10 mins, no toothpaste</p>
+<p><b>3. Choking:</b> 5 back blows + 5 belly pushes</p>
+<p><b>4. Fainting:</b> Lay person down, raise legs</p>
+<p style="color:#dc2626"><b>Call for help, don't wait!</b></p>
+</div>
+</div>
+
+<div class="section" id="courses">
+<h2>📚 Our Courses</h2>
+<div class="card"><h3>Basic First Aid - 1 Day</h3><p>CPR, Bleeding, Burns, Choking, Fainting</p><p>For Everyone - Students, Parents, Drivers</p><span class="price">₦15,000</span></div>
+<div class="card"><h3>Workplace First Aid - 2 Days</h3><p>Office, School, Factory Safety + Certificate</p><p>For Companies & Schools</p><span class="price">₦30,000</span></div>
+<div class="card"><h3>Baby & Child First Aid</h3><p>Choking, Fever, Falls for Parents & Nannies</p><p>Online Class</p><span class="price">₦12,000</span></div>
+</div>
+
+<div class="section">
+<h2>📝 Register Now</h2>
+<input type="text" id="name" placeholder="Your Full Name">
+<select id="course">
+<option>Basic First Aid - ₦15,000</option>
+<option>Workplace First Aid - ₦30,000</option>
+<option>Baby & Child First Aid - ₦12,000</option>
+</select>
+<input type="text" id="city" placeholder="Your City e.g. Benin City">
+<button class="btn btn-red" onclick="reg()" style="width:100%;border:none;cursor:pointer">Register on WhatsApp</button>
+<p style="text-align:center;color:#6b7280">You go get Certificate after training</p>
+</div>
+
+<div class="section">
+<h2>📞 Contact</h2>
+<p>WhatsApp: <a href="https://wa.me/2349165905386" style="color:#dc2626">+234 916 590 5386</a></p>
+<p>Instagram: @hassy3223</p>
+<p>Built by Hassan Yunusa</p>
+</div>
+
+<footer>© 2026 Fast Aid Nigeria - Learn First Aid, Save A Life</footer>
+
+<script>
+function reg(){
+var n=document.getElementById('name').value;
+var c=document.getElementById('course').value;
+var city=document.getElementById('city').value;
+if(!n||!city){alert('Please put your name and city');return;}
+var text="Hello Fast Aid! My name is "+n+" from "+city+". I want to register for: "+c;
+window.open("https://wa.me/2349165905386?text="+encodeURIComponent(text),'_blank');
+}
+</script>
+</body>
+</html>
